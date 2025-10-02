@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Friends Americana - Perfiles</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-left">
+      <img src="https://via.placeholder.com/44x44.png?text=FA" alt="logo" class="logo">
+      <div>
+        <h1 class="brand">Friends Americana</h1>
+        <p class="tag">Perfiles</p>
+      </div>
+    </div>
+
+    <nav class="nav-right">
+      <a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Inicio</a>
+      <a href="perfiles.html" class="nav-link active"><i class="fa-solid fa-id-card"></i> Perfiles</a>
+      <a href="feed.html" class="nav-link"><i class="fa-solid fa-newspaper"></i> Feed</a>
+      <a href="marketplace.html" class="nav-link"><i class="fa-solid fa-store"></i> Marketplace</a>
+      <a href="universidad.html" class="nav-link"><i class="fa-solid fa-bullhorn"></i> Universidad</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section-header">
+      <h2>Perfiles</h2>
+      <p>Explora estudiantes y abre un perfil para ver más detalles.</p>
+      <br>
+    </section>
+
+    <section class="profiles-grid">
+      <!-- Card 1 -->
+      <article class="profile-card" data-id="1">
+        <img class="avatar" src="https://randomuser.me/api/portraits/women/44.jpg" alt="Ana">
+        <div class="profile-info">
+          <h3>Ana Gómez <span class="badge">Derecho</span></h3>
+          <p class="small">Intereses: Debate · Investigación · Voluntariado</p>
+          <div class="card-actions">
+            <button class="btn small" onclick="openProfile(1)"><i class="fa-solid fa-eye"></i> Ver perfil</button>
+            <button class="btn outline small" onclick="startChat('Ana Gómez')"><i class="fa-solid fa-comment"></i> Mensaje</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="profile-card" data-id="2">
+        <img class="avatar" src="https://randomuser.me/api/portraits/men/32.jpg" alt="Juan">
+        <div class="profile-info">
+          <h3>Juan Pérez <span class="badge">Ingeniería</span></h3>
+          <p class="small">Intereses: Robótica · Música · Startups</p>
+          <div class="card-actions">
+            <button class="btn small" onclick="openProfile(2)"><i class="fa-solid fa-eye"></i> Ver perfil</button>
+            <button class="btn outline small" onclick="startChat('Juan Pérez')"><i class="fa-solid fa-comment"></i> Mensaje</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="profile-card" data-id="3">
+        <img class="avatar" src="https://randomuser.me/api/portraits/women/68.jpg" alt="Carla">
+        <div class="profile-info">
+          <h3>Carla Ruiz <span class="badge">Comunicación</span></h3>
+          <p class="small">Intereses: Fotografía · Diseño · Eventos</p>
+          <div class="card-actions">
+            <button class="btn small" onclick="openProfile(3)"><i class="fa-solid fa-eye"></i> Ver perfil</button>
+            <button class="btn outline small" onclick="startChat('Carla Ruiz')"><i class="fa-solid fa-comment"></i> Mensaje</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Add more cards as needed -->
+    </section>
+
+    <!-- Perfil modal (simulado) -->
+    <div id="profileModal" class="modal hidden">
+      <div class="modal-card">
+        <button class="modal-close" onclick="closeProfile()"><i class="fa-solid fa-xmark"></i></button>
+        <div id="profileContent"></div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <p>Friends Americana — Demo © 2025</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

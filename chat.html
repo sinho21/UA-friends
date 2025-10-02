@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Friends Americana - Chat</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-left">
+    <img src="https://via.placeholder.com/44x44.png?text=FA" alt="logo" class="logo">
+    <div>
+      <h1 class="brand">Friends Americana</h1>
+      <p class="tag">Conecta · Emprende · Comparte</p>
+    </div>
+  </div>
+  <button class="hamburger" id="hamburgerBtn"><i class="fa-solid fa-bars"></i></button>
+  <nav class="nav-right" id="navRight">
+    <a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Inicio</a>
+    <a href="perfiles.html" class="nav-link"><i class="fa-solid fa-id-card"></i> Perfiles</a>
+    <a href="feed.html" class="nav-link"><i class="fa-solid fa-newspaper"></i> Feed</a>
+    <a href="marketplace.html" class="nav-link"><i class="fa-solid fa-store"></i> Marketplace</a>
+    <a href="universidad.html" class="nav-link"><i class="fa-solid fa-bullhorn"></i> Universidad</a>
+  </nav>
+</header>
+
+<main class="main container">
+
+  <section class="chat-container">
+    <div class="chat-messages" id="chatMessages">
+      <div class="message user1">
+        <span class="msg-author">Isacc</span>
+        <p>¡Hola! ¿Cómo va todo en la uni?</p>
+      </div>
+      <div class="message user2">
+        <span class="msg-author">María</span>
+        <p>¡Hola! Todo bien, ¿y tú?</p>
+      </div>
+    </div>
+    <div class="chat-input">
+      <input type="text" id="chatInput" placeholder="Escribe tu mensaje...">
+      <button id="sendChat"><i class="fa-solid fa-paper-plane"></i></button>
+    </div>
+  </section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

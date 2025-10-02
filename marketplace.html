@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Friends Americana - Marketplace</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-left">
+      <img src="https://via.placeholder.com/44x44.png?text=FA" alt="logo" class="logo">
+      <div>
+        <h1 class="brand">Friends Americana</h1>
+        <p class="tag">Marketplace</p>
+      </div>
+    </div>
+
+    <nav class="nav-right">
+      <a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Inicio</a>
+      <a href="perfiles.html" class="nav-link"><i class="fa-solid fa-id-card"></i> Perfiles</a>
+      <a href="feed.html" class="nav-link"><i class="fa-solid fa-newspaper"></i> Feed</a>
+      <a href="marketplace.html" class="nav-link active"><i class="fa-solid fa-store"></i> Marketplace</a>
+      <a href="universidad.html" class="nav-link"><i class="fa-solid fa-bullhorn"></i> Universidad</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section-header">
+      <h2>Marketplace</h2>
+      <p>Compra, vende o contrata servicios entre estudiantes (demo funcional del frontend).</p>
+    </section>
+
+<section class="market-grid" id="marketGrid">
+  <div class="market-item">
+    <img class="market-img" src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800" alt="Laptop usada">
+    <h4>Laptop Lenovo Ideapad</h4>
+    <p class="price">$1.200.000 COP</p>
+    <p>Buen estado, ideal para clases virtuales. 8GB RAM.</p>
+    <button class="btn small primary" onclick="addToCart('Laptop Lenovo', 1200000)">Añadir</button>
+  </div>
+
+
+  <div class="market-item">
+    <img class="market-img" src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=800" alt="Tutorías">
+    <h4>Tutorías de matemáticas</h4>
+    <p class="price">$30.000 COP/hora</p>
+    <p>Clases personalizadas para parciales y talleres.</p>
+    <button class="btn small primary" onclick="addToCart('Tutorías de matemáticas', 30000)">Añadir</button>
+  </div>
+
+  <div class="market-item">
+    <img class="market-img" src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=800" alt="Audífonos">
+    <h4>Audífonos inalámbricos</h4>
+    <p class="price">$180.000 COP</p>
+    <p>Cancelación de ruido, poco uso y estuche incluido.</p>
+    <button class="btn small primary" onclick="addToCart('Audífonos JBL', 180000)">Añadir</button>
+  </div>
+
+  <div class="market-item">
+    <img class="market-img" src="https://images.unsplash.com/photo-1597362925123-77861d3fbac7?w=800" alt="Libros">
+    <h4>Libros de derecho usados</h4>
+    <p class="price">$70.000 COP</p>
+    <p>Lote de 4 libros en excelente estado.</p>
+    <button class="btn small primary" onclick="addToCart('Libros de derecho', 70000)">Añadir</button>
+  </div>
+</section>
+
+
+    <section class="cart-preview">
+      <h3>Carrito (simulado)</h3>
+      <ul id="cartList"></ul>
+      <div class="cart-actions">
+        <button class="btn outline" onclick="clearCart()">Vaciar</button>
+        <button class="btn primary" onclick="checkout()" id="checkoutBtn">Simular compra</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Friends Americana — Demo © 2025</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

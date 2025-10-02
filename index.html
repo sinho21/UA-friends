@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Friends Americana - Inicio</title>
+
+  <!-- Fuentes e iconos -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-left">
+      <img src="https://via.placeholder.com/44x44.png?text=FA" alt="Friends Americana logo" class="logo">
+      <div>
+        <h1 class="brand">Friends Americana</h1>
+        <p class="tag">Conecta · Emprende · Comparte</p>
+      </div>
+    </div>
+
+    <nav class="nav-right">
+      <a href="index.html" class="nav-link active"><i class="fa-solid fa-house"></i> Inicio</a>
+      <a href="perfiles.html" class="nav-link"><i class="fa-solid fa-id-card"></i> Perfiles</a>
+      <a href="feed.html" class="nav-link"><i class="fa-solid fa-newspaper"></i> Feed</a>
+      <a href="marketplace.html" class="nav-link"><i class="fa-solid fa-store"></i> Marketplace</a>
+      <a href="universidad.html" class="nav-link"><i class="fa-solid fa-bullhorn"></i> Universidad</a>
+
+      <!-- ✅ ICONO DE PERFIL AÑADIDO -->
+      <a href="perfil.html" class="profile-icon">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Mi perfil">
+      </a>
+    </nav>
+  </header>
+
+  <main class="main container">
+    <section class="hero">
+      <div class="hero-left">
+        <h2>La red social de la Universidad Americana</h2>
+        <p>Conecta con compañeros, emprende en el marketplace y comparte lo que importa. Demostración interactiva para presentación.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="perfiles.html"><i class="fa-solid fa-users"></i> Ver perfiles</a>
+          <a class="btn outline" href="marketplace.html"><i class="fa-solid fa-store"></i> Ir al marketplace</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=800&auto=format&fit=crop&crop=faces" alt="Estudiantes" class="hero-img">
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature-card">
+        <i class="fa-solid fa-id-badge feature-icon"></i>
+        <h3>Perfiles interactivos</h3>
+        <p>Perfil con intereses, etnia opcional y actividad académica para promover la diversidad.</p>
+      </div>
+      <div class="feature-card">
+        <i class="fa-solid fa-brain feature-icon"></i>
+        <h3>Escucha con IA</h3>
+        <p>Análisis de sentimientos y alertas (demo) para apoyar bienestar estudiantil.</p>
+      </div>
+      <div class="feature-card">
+        <i class="fa-solid fa-cart-shopping feature-icon"></i>
+        <h3>Marketplace seguro</h3>
+        <p>Compra, vende o contrata servicios entre estudiantes (simulado).</p>
+      </div>
+    </section>
+
+    <section class="quick-links">
+      <h3>Accesos rápidos</h3>
+      <div class="links-grid">
+        <a class="card-link" href="feed.html"><i class="fa-solid fa-newspaper"></i><span>Ver feed</span></a>
+        <a class="card-link" href="perfiles.html"><i class="fa-solid fa-user"></i><span>Explorar perfiles</span></a>
+        <a class="card-link" href="marketplace.html"><i class="fa-solid fa-store"></i><span>Marketplace</span></a>
+        <a class="card-link" href="universidad.html"><i class="fa-solid fa-bullhorn"></i><span>Avisos</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Friends Americana — Demo · Universidad Americana de Barranquilla © 2025</p>
+  </footer>
+
+<!-- Menú hamburguesa -->
+<button class="hamburger" id="hamburgerBtn"><i class="fa-solid fa-bars"></i></button>
+<nav class="mobile-nav hidden" id="mobileNav">
+  <a href="index.html"><i class="fa-solid fa-house"></i> Inicio</a>
+  <a href="perfiles.html"><i class="fa-solid fa-id-card"></i> Perfiles</a>
+  <a href="feed.html"><i class="fa-solid fa-newspaper"></i> Feed</a>
+  <a href="marketplace.html"><i class="fa-solid fa-store"></i> Marketplace</a>
+  <a href="universidad.html"><i class="fa-solid fa-bullhorn"></i> Universidad</a>
+  <a href="perfil.html"><i class="fa-solid fa-user"></i> Mi Perfil</a>
+</nav>
+
+  <script src="app.js"></script>
+</body>
+</html>

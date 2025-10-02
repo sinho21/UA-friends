@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil - Friends Americana</title>
+
+  <!-- Fuentes e iconos -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-left">
+    <img src="https://via.placeholder.com/44x44.png?text=FA" alt="Logo" class="logo">
+    <div>
+      <h1 class="brand">Friends Americana</h1>
+      <p class="tag">Conecta · Emprende · Comparte</p>
+    </div>
+  </div>
+
+  <nav class="nav-right">
+    <a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Inicio</a>
+    <a href="perfiles.html" class="nav-link"><i class="fa-solid fa-id-card"></i> Perfiles</a>
+    <a href="feed.html" class="nav-link"><i class="fa-solid fa-newspaper"></i> Feed</a>
+    <a href="marketplace.html" class="nav-link"><i class="fa-solid fa-store"></i> Marketplace</a>
+    <a href="universidad.html" class="nav-link"><i class="fa-solid fa-bullhorn"></i> Universidad</a>
+    <a href="perfil.html" class="profile-icon">
+      <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Mi perfil">
+    </a>
+  </nav>
+</header>
+
+<main class="profile-page container">
+
+  <!-- PORTADA -->
+  <section class="profile-header">
+    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=1200&auto=format&fit=crop" alt="Portada" class="cover-photo">
+    <div class="profile-info">
+      <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Foto perfil" class="profile-pic-large">
+      <h2>Carlos Mendoza</h2>
+      <p class="career"><i class="fa-solid fa-graduation-cap"></i> Ingeniería de Sistemas</p>
+      <div class="profile-buttons">
+        <a href="#" class="btn"><i class="fa-solid fa-user-plus"></i> Conectar</a>
+        <a href="#" class="btn"><i class="fa-solid fa-comment-dots"></i> Mensaje</a>
+        <a href="#" class="btn btn-edit"><i class="fa-solid fa-pen-to-square"></i> Editar Perfil</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INFO PERSONAL -->
+  <section class="profile-details">
+    <div class="profile-section">
+      <h3>Sobre mí</h3>
+      <p>Apasionado por la tecnología, el desarrollo de apps y los proyectos colaborativos. Me gusta emprender y crear soluciones para estudiantes.</p>
+    </div>
+    <div class="profile-section">
+      <h3>Intereses</h3>
+      <ul class="profile-tags">
+        <li>Programación</li>
+        <li>Startups</li>
+        <li>Fútbol</li>
+        <li>UI/UX</li>
+      </ul>
+    </div>
+    <div class="profile-section">
+      <h3>Etnia</h3>
+      <p>Afrocolombiano</p>
+    </div>
+  </section>
+
+  <!-- POSTS -->
+  <section class="profile-posts">
+    <h3>Publicaciones</h3>
+
+    <div class="post-card">
+      <div class="post-header">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Foto perfil" class="post-pic">
+        <div>
+          <h4>Carlos Mendoza</h4>
+          <p class="post-date">Hace 2 horas</p>
+        </div>
+      </div>
+      <p class="post-text">Acabo de terminar un proyecto de aplicación móvil para la universidad, ¡emocionado por probarlo con mis compañeros!</p>
+      <img src="https://images.unsplash.com/photo-1581091215361-4c44b0ee983d?q=80&w=800&auto=format&fit=crop" alt="Post image" class="post-img">
+      <div class="post-actions">
+        <a href="#"><i class="fa-regular fa-thumbs-up"></i> Me gusta</a>
+        <a href="#"><i class="fa-regular fa-comment"></i> Comentar</a>
+        <a href="#"><i class="fa-solid fa-share"></i> Compartir</a>
+      </div>
+    </div>
+
+    <div class="post-card">
+      <div class="post-header">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Foto perfil" class="post-pic">
+        <div>
+          <h4>Carlos Mendoza</h4>
+          <p class="post-date">Hace 1 día</p>
+        </div>
+      </div>
+      <p class="post-text">Aquí un pequeño video demostrativo de la app.</p>
+      <video controls class="post-video">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        Tu navegador no soporta video.
+      </video>
+      <div class="post-actions">
+        <a href="#"><i class="fa-regular fa-thumbs-up"></i> Me gusta</a>
+        <a href="#"><i class="fa-regular fa-comment"></i> Comentar</a>
+        <a href="#"><i class="fa-solid fa-share"></i> Compartir</a>
+      </div>
+    </div>
+
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Friends Americana © 2025</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Friends Americana - Universidad</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-left">
+      <img src="https://via.placeholder.com/44x44.png?text=FA" alt="logo" class="logo">
+      <div>
+        <h1 class="brand">Friends Americana</h1>
+        <p class="tag">Avisos oficiales</p>
+      </div>
+    </div>
+
+    <nav class="nav-right">
+      <a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Inicio</a>
+      <a href="perfiles.html" class="nav-link"><i class="fa-solid fa-id-card"></i> Perfiles</a>
+      <a href="feed.html" class="nav-link"><i class="fa-solid fa-newspaper"></i> Feed</a>
+      <a href="marketplace.html" class="nav-link"><i class="fa-solid fa-store"></i> Marketplace</a>
+      <a href="universidad.html" class="nav-link active"><i class="fa-solid fa-bullhorn"></i> Universidad</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero-notice">
+      <h2>Comunicados de la Universidad</h2>
+      <p>Noticias oficiales, fechas importantes y eventos.</p>
+    </section>
+
+    <section class="notice-grid">
+      <article class="notice-card">
+        <div class="notice-meta">
+          <span class="date">01 Oct 2025</span>
+          <span class="type">Matrícula</span>
+        </div>
+        <h3>Apertura de matrícula semestre 2026-1</h3>
+        <p>La Secretaría Académica informa que la matrícula del semestre 2026-1 inicia el 5 de octubre. Consulte horarios y pasos en el portal institucional.</p>
+        <button class="btn small outline" onclick="openNotice('matricula')">Ver detalle</button>
+      </article>
+
+      <article class="notice-card">
+        <div class="notice-meta">
+          <span class="date">28 Sep 2025</span>
+          <span class="type">Evento</span>
+        </div>
+        <h3>Feria de emprendimiento estudiantil</h3>
+        <p>Inscripciones abiertas para estudiantes que quieran exponer sus proyectos. Fecha: 20 de noviembre.</p>
+        <button class="btn small outline" onclick="openNotice('feria')">Ver detalle</button>
+      </article>
+
+      <article class="notice-card">
+        <div class="notice-meta">
+          <span class="date">20 Sep 2025</span>
+          <span class="type">Bienestar</span>
+        </div>
+        <h3>Atención psicológica gratuita</h3>
+        <p>El área de bienestar ofrece atención presencial y virtual. Agenda previa y protocolo de confidencialidad.</p>
+        <button class="btn small outline" onclick="openNotice('bienestar')">Ver detalle</button>
+      </article>
+    </section>
+
+    <!-- Modal de aviso -->
+    <div id="noticeModal" class="modal hidden">
+      <div class="modal-card">
+        <button class="modal-close" onclick="closeNotice()"><i class="fa-solid fa-xmark"></i></button>
+        <div id="noticeContent"></div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <p>Friends Americana — Demo © 2025</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

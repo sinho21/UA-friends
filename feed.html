@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Friends Americana - Feed</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-left">
+      <img src="https://via.placeholder.com/44x44.png?text=FA" alt="logo" class="logo">
+      <div>
+        <h1 class="brand">Friends Americana</h1>
+        <p class="tag">Feed</p>
+      </div>
+    </div>
+
+    <nav class="nav-right">
+      <a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Inicio</a>
+      <a href="perfiles.html" class="nav-link"><i class="fa-solid fa-id-card"></i> Perfiles</a>
+      <a href="feed.html" class="nav-link active"><i class="fa-solid fa-newspaper"></i> Feed</a>
+      <a href="marketplace.html" class="nav-link"><i class="fa-solid fa-store"></i> Marketplace</a>
+      <a href="universidad.html" class="nav-link"><i class="fa-solid fa-bullhorn"></i> Universidad</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="new-post">
+      <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="tu foto" class="avatar-small">
+      <textarea id="postText" placeholder="Comparte algo con la comunidad..."></textarea>
+      <div class="post-actions">
+        <button class="btn" onclick="createPost()"><i class="fa-solid fa-paper-plane"></i> Publicar</button>
+      </div>
+    </section>
+
+    <section class="posts" id="postsList">
+      <!-- Posts se generan desde app.js -->
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Friends Americana — Demo © 2025</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
