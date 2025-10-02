@@ -11,11 +11,29 @@ const examplePosts = [
 ];
 
 const marketItems = [
-  { id: 'p1', title: 'Laptop Lenovo Ideapad', img: 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800', price: 'COP 1.200.000', seller: 'Ana Gómez' },
-  { id: 'p2', title: 'Pack de cuadernos', img: 'https://images.unsplash.com/photo-1598032894512-63c37d0f97a6?w=800', price: 'COP 25.000', seller: 'María López' },
-  { id: 'p3', title: 'Tutorías de matemáticas', img: 'https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=800', price: 'COP 30.000 /hora', seller: 'Juan Pérez' },
-  { id: 'p4', title: 'Audífonos JBL', img: 'https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=800', price: 'COP 180.000', seller: 'Carla Ruiz' },
+  { 
+    id: 'p1',
+    title: 'Laptop Lenovo Ideapad',
+    img: 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80',
+    price: 'COP 1.200.000',
+    seller: 'Ana Gómez'
+  },
+  { 
+    id: 'p3',
+    title: 'Tutorías de matemáticas',
+    img: 'https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=800&q=80',
+    price: 'COP 30.000 /hora',
+    seller: 'Juan Pérez'
+  },
+{
+  id: 'p4',
+  title: 'Audífonos',
+  img: 'imagenes/audifonos-inalambricos-para-iphone-airpods-pro-3-generacion.webp',
+  price: 'COP 180.000',
+  seller: 'Carla Ruiz'
+}
 ];
+
 
 let cart = [];
 
